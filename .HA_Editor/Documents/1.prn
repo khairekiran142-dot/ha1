@@ -1,0 +1,23 @@
+﻿<xpml><page quantity='0' pitch='35.0 mm'></xpml>I8,A
+ZN
+q750
+S1
+O
+JF
+KIZZQ0
+KI9+0.0
+D12
+ZT
+Q200,10
+Arglabel 351 31
+exit
+KI40
+<xpml></page></xpml><xpml><page quantity='1' pitch='35.0 mm'></xpml>N
+A750,225,2,4,1,2,N," VI-SON CABLES PVT.LTD.PUNE"
+A740,150,2,4,1,1,N," PART NO: 76080002   REV:0A"
+A740,120,2,4,1,1,N," P. NAME :REAR WIRING HARNESS(OBDII)"
+A737,90,2,4,1,1,N,"  MODEL:ATUL GEM 435 CC BS-VI(DIESEL)OP:A/R"
+A746,180,2,4,1,1,N," CUSTOMER:ATUL AUTO LTD."
+A737,60,2,4,1,1,N,"  DATE: $DMY $TIM SR.NO:$PC1 TESTED OK"
+P01
+<xpml></page></xpml><xpml><end/></xpml>
